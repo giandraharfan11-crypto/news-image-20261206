@@ -1,5 +1,11 @@
 # One Day in the News — Sunday, 6 December 2026
 
+[![make.fun](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206)
+[![rank](https://make.fun/badge/news-image-20261206/giandraharfan11-crypto/news-image-20261206/rank.svg)](https://make.fun/bounty/news-image-20261206)
+[![reward](https://make.fun/badge/news-image-20261206/giandraharfan11-crypto/news-image-20261206/reward.svg)](https://make.fun/bounty/news-image-20261206)
+
+Entry for the [make.fun news-image-20261206 bounty](https://make.fun/bounty/news-image-20261206).
+
 A single image that sums up the world news of Sunday, 6 December 2026,
 for the make.fun `news-image-20261206` competition. The image is a
 newspaper-style front page: a masthead with the date, one lead story and
